@@ -36,11 +36,11 @@ public:
 
         // Coarse turn
         angular_speed_coarse_ = 0.4;
-        angle_coarse_thresh_ = 6.0 * PI / 180.0;
+        angle_coarse_thresh_ = 6.0 * M_PI / 180.0;
 
         // Fine turn
         angular_speed_fine_ = 0.15;
-        angle_tolerance_fine_ = 0.5 * PI / 180.0;
+        angle_tolerance_fine_ = 0.5 * M_PI / 180.0;
 
         dist_tolerance_ = 0.01;
 
@@ -57,8 +57,6 @@ private:
     rclcpp::Publisher<geometry_msgs::msg::TwistStamped>::SharedPtr cmd_pub_;
     rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr odom_sub_;
     rclcpp::TimerBase::SharedPtr timer_;
-
-    static constexpr double PI = 3.14159;
 
     // State machine
     enum class State
@@ -109,14 +107,14 @@ private:
 
     double normalize_angle(double angle)
     {
-        while(angle > PI)
+        while(angle > M_PI)
         {
-            angle -= 2.0 * PI;
+            angle -= 2.0 * M_PI;
         }
 
-        while(angle < -PI)
+        while(angle < -M_PI)
         {
-            angle += 2.0 * PI;
+            angle += 2.0 * M_PI;
         }
 
         return angle;
@@ -148,7 +146,7 @@ private:
         geometry_msgs::msg::TwistStamped msg;
 
         msg.header.stamp = this->now();
-        msg.header.frame_id = "base_link";
+        msg.header.frame_id = "base_footprint";
 
         msg.twist = twist;
 
@@ -158,11 +156,11 @@ private:
     void start_turn()
     {
         turn_start_yaw_ = current_yaw_;
-        turn_target_yaw_ = normalize_angle(turn_start_yaw_ + PI / 2.0);
+        turn_target_yaw_ = normalize_angle(turn_start_yaw_ + M_PI / 2.0);
 
         state_ = State::TURN_COARSE;
 
-        RCLCPP_INFO(this->get_logger(), "Starting turn. Target yaw: %.2f degrees", turn_target_yaw_ * 180.0 / PI);
+        RCLCPP_INFO(this->get_logger(), "Starting turn. Target yaw: %.2f degrees", turn_target_yaw_ * 180.0 / M_PI);
     }
 
     geometry_msgs::msg::Twist control_turn(bool coarse)

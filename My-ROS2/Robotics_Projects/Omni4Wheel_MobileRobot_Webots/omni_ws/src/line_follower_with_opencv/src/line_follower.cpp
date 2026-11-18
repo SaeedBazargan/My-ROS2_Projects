@@ -165,7 +165,7 @@ private:
 
             // >>>>>>>>>>>>>>>> Publish velocity command
             cmd.header.stamp = this->get_clock()->now();
-            cmd.header.frame_id = "base_link";
+            cmd.header.frame_id = "base_footprint";
             publisher_->publish(cmd);
 
             // Display images

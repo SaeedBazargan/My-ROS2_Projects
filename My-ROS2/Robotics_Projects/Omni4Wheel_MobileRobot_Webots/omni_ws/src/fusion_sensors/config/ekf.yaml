@@ -13,7 +13,7 @@
         odom_frame: odom
         base_link_frame: base_footprint
         world_frame: odom
-        publish_tf: true
+        publish_tf: false
         publish_acceleration: false
 
         odom0: diff_drive_controller/odom
@@ -22,7 +22,7 @@
                       true, true, false, # dX , dY , dZ
                       false, false, true, # droll , dpitch ,dyaw
                       false, false, false] # ddX , ddY , ddZ
-        odom0_queue_size: 2
+        odom0_queue_size: 10
         odom0_nodelay: true
         odom0_differential: false
         odom0_relative: true

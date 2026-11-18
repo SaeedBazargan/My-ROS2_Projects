@@ -11,7 +11,6 @@ from ament_index_python.packages import get_package_share_path
 from webots_ros2_driver.webots_launcher import WebotsLauncher
 from webots_ros2_driver.webots_controller import WebotsController
 
-
 def generate_launch_description():
 
     # Paths
@@ -92,6 +91,7 @@ def generate_launch_description():
         name="rviz2",
         output="screen",
         arguments=["-d", rviz_config_path],
+        parameters=[{'use_sim_time': use_sim_time}]
     )
 
     return LaunchDescription([
