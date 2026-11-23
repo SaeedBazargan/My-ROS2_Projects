@@ -37,7 +37,7 @@ def generate_launch_description():
         # source ~/.bashrc
         # Now:
         # gz-nvidia sim
-        
+
         cmd=[
             "bash",
             "-ic",
@@ -122,5 +122,5 @@ def generate_launch_description():
         ros_gazebo_bridge_node,
         joint_state_broadcaster_spawner,
         omni_wheel_drive_controller_spawner,
-        # rviz_node,
+        rviz_node,
     ])

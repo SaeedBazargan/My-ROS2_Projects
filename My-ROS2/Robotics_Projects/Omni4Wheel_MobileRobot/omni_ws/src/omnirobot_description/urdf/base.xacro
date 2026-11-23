@@ -6,7 +6,7 @@
       <!--MX_001/MX_001.Part__Feature001.-->
       <origin rpy="-3.1415926535897927 0 0" xyz="-0.015 0.0045 0.016"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/dc07_00a_dummy_none.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/dc07_00a_dummy_none.dae"/>
       </geometry>
     </visual>
     <inertial>
@@ -20,7 +20,7 @@
       <!--MX_003/MX_002.Part__Feature002.-->
       <origin rpy="-3.1415926535897927 0 0" xyz="-0.015 0.0045 0.016"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/dc07_00a_dummy_none001.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/dc07_00a_dummy_none001.dae"/>
       </geometry>
     </visual>
     <inertial>
@@ -34,7 +34,7 @@
       <!--MX_005/MX_003.Part__Feature003.-->
       <origin rpy="3.1415926535897927 0 0" xyz="0.015 0.0045 0.016"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/dc07_00a_dummy_none002.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/dc07_00a_dummy_none002.dae"/>
       </geometry>
     </visual>
     <inertial>
@@ -48,7 +48,7 @@
       <!--MX_007/MX_004.Part__Feature004.-->
       <origin rpy="3.1415926535897927 0 0" xyz="-0.015 0.0045 0.016"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/dc07_00a_dummy_none003.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/dc07_00a_dummy_none003.dae"/>
       </geometry>
     </visual>
     <inertial>
@@ -62,21 +62,21 @@
       <!--OmniWheel001/OmniWheel004.Part__Feature005.-->
       <origin rpy="3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/omnibase_predeterminado.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/omnibase_predeterminado.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel001/OmniWheel004.Part__Feature006.-->
       <origin rpy="3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/nut_predeterminado.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/nut_predeterminado.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel001/OmniWheel004.Part__Feature007.-->
       <origin rpy="3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/fusion001.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/fusion001.dae"/>
       </geometry>
     </visual>
     <collision>
@@ -97,21 +97,21 @@
       <!--OmniWheel003/OmniWheel005.Part__Feature008.-->
       <origin rpy="3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/omnibase_predeterminado001.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/omnibase_predeterminado001.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel003/OmniWheel005.Part__Feature009.-->
       <origin rpy="3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/nut_predeterminado001.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/nut_predeterminado001.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel003/OmniWheel005.Part__Feature010.-->
       <origin rpy="3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/fusion002.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/fusion002.dae"/>
       </geometry>
     </visual>
     <collision>
@@ -132,21 +132,21 @@
       <!--OmniWheel005/OmniWheel006.Part__Feature011.-->
       <origin rpy="-3.141592653589793 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/omnibase_predeterminado002.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/omnibase_predeterminado002.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel005/OmniWheel006.Part__Feature012.-->
       <origin rpy="-3.141592653589793 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/nut_predeterminado002.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/nut_predeterminado002.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel005/OmniWheel006.Part__Feature013.-->
       <origin rpy="-3.141592653589793 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/fusion003.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/fusion003.dae"/>
       </geometry>
     </visual>
     <collision>
@@ -167,21 +167,21 @@
       <!--OmniWheel007/OmniWheel007.Part__Feature014.-->
       <origin rpy="-3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/omnibase_predeterminado003.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/omnibase_predeterminado003.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel007/OmniWheel007.Part__Feature015.-->
       <origin rpy="-3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/nut_predeterminado003.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/nut_predeterminado003.dae"/>
       </geometry>
     </visual>
     <visual>
       <!--OmniWheel007/OmniWheel007.Part__Feature016.-->
       <origin rpy="-3.1415926535897927 0 0" xyz="-0.00480373 -0.000638646 0.0345"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/fusion004.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/fusion004.dae"/>
       </geometry>
     </visual>
     <collision>
@@ -202,14 +202,14 @@
       <!--Assembly001/Assembly002.Part__Feature.-->
       <origin rpy="0 0 0" xyz="0.0 0.0 0.017"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/fusion.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/fusion.dae"/>
       </geometry>
     </visual>
     <collision>
       <!--col__l_Assembly001__col_Assembly001__BoundBox/col_Assembly001__BoundBox.-->
       <origin rpy="0 0 0" xyz="0.0 0.0 0.04475"/>
       <geometry>
-        <box size="0.16 0.12 0.0555"/>
+        <box size="0.16 0.11 0.0555"/>
       </geometry>
     </collision>
     <inertial>
@@ -223,7 +223,7 @@
       <!--Body001/Body002.-->
       <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/body.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/body.dae"/>
       </geometry>
     </visual>
     <inertial>
@@ -232,6 +232,19 @@
       <inertia ixx="0.00011355729857447346" ixy="2.8690556064248077e-21" ixz="6.766640581190585e-24" iyy="0.00020172717829805288" iyz="0.0" izz="0.00031503148433323526"/>
     </inertial>
   </link>
+  <link name="l_Body002">
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+      <geometry>
+        <mesh filename="package://omnirobot_description/meshes/body.dae"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <mass value="0.09487173723413107"/>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.002"/>
+      <inertia ixx="0.00011355729857447346" ixy="2.8690556064248077e-21" ixz="6.766640581190585e-24" iyy="0.00020172717829805288" iyz="0.0" izz="0.00031503148433323526"/>
+    </inertial>
+  </link>  
   <joint name="MX1_Base_LeftTop_Joint" type="fixed">
     <parent link="base_link"/>
     <child link="l_MX_001"/>
@@ -260,28 +273,28 @@
     <child link="l_OmniWheel001"/>
     <origin rpy="0 0 0" xyz="-0.015 0.0045 -0.0076"/>
     <axis xyz="0 0 -1"/>
-    <limit effort="10.0" velocity="1.7453292519943295"/>
+    <limit effort="10.0" velocity="20.0"/>
   </joint>
   <joint name="Omni2_MX2_Joint" type="continuous">
     <parent link="l_MX_003"/>
     <child link="l_OmniWheel003"/>
     <origin rpy="0 0 0" xyz="-0.015 0.0045 -0.0076"/>
     <axis xyz="0 0 -1"/>
-    <limit effort="10.0" velocity="1.7453292519943295"/>
+    <limit effort="10.0" velocity="20.0"/>
   </joint>
   <joint name="Omni3_MX3_Joint" type="continuous">
     <parent link="l_MX_005"/>
     <child link="l_OmniWheel005"/>
     <origin rpy="0 0 0" xyz="0.015 0.0045 -0.0076"/>
-    <axis xyz="0 0 -1"/>
-    <limit effort="10.0" velocity="1.7453292519943295"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10.0" velocity="20.0"/>
   </joint>
   <joint name="Omni4_MX4_Joint" type="continuous">
     <parent link="l_MX_007"/>
     <child link="l_OmniWheel007"/>
     <origin rpy="0 0 0" xyz="-0.015 0.0045 -0.0076"/>
-    <axis xyz="0 0 -1"/>
-    <limit effort="10.0" velocity="1.7453292519943295"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10.0" velocity="20.0"/>
   </joint>
 
 
@@ -298,6 +311,12 @@
     <parent link="base_footprint"/>
     <child link="base_link"/>
     <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <joint name="base3_base2_Joint" type="fixed">
+    <parent link="l_Body001"/>
+    <child link="l_Body002"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.052"/>
   </joint>
 
 </robot>

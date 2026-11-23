@@ -6,6 +6,8 @@
     <xacro:include filename="$(find omnirobot_description)/urdf/base.xacro"/>
     <xacro:include filename="$(find omnirobot_description)/urdf/camera.xacro"/>
     <xacro:include filename="$(find omnirobot_description)/urdf/gazebo.xacro"/>
+    <xacro:include filename="$(find omnirobot_description)/urdf/imu.xacro"/>
+    <xacro:include filename="$(find omnirobot_description)/urdf/lidar.xacro"/>
 
     <ros2_control name="omnirobot_gazebo" type="system">
         <hardware>
@@ -39,7 +41,9 @@
     
     <gazebo>
         <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
-            <parameters>$(find omnirobot_bringup)/config/controllers.yaml</parameters>
+            <parameters>
+                $(find omnirobot_bringup)/config/controllers.yaml
+            </parameters>
         </plugin>
     </gazebo>
 

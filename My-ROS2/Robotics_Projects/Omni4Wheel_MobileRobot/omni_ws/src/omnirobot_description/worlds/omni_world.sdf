@@ -1,5 +1,10 @@
 <sdf version='1.10'>
   <world name='empty'>
+    <plugin
+      filename="gz-sim-sensors-system"
+      name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>  
     <physics name='1ms' type='ignored'>
       <max_step_size>0.002</max_step_size>
       <real_time_factor>1</real_time_factor>
@@ -75,7 +80,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/worlds/models/line.stl</uri>
+              <uri>models/line.stl</uri>
             </mesh>
           </geometry>
           <material> 
@@ -87,7 +92,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <uri>file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/worlds/models/line.stl</uri>
+              <uri>models/line.stl</uri>
             </mesh>
           </geometry>
         </collision>
@@ -117,14 +122,14 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/worlds/models/room.stl</uri>
+              <uri>models/room.stl</uri>
             </mesh>
           </geometry>
         </visual>
         <collision name='collision'>
           <geometry>
             <mesh>
-              <uri>file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/worlds/models/room.stl</uri>
+              <uri>models/room.stl</uri>
             </mesh>
           </geometry>
         </collision>

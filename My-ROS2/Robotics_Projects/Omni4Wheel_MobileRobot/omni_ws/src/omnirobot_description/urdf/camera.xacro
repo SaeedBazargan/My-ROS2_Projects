@@ -3,22 +3,38 @@
   <link name="camera_link">
     <visual>
       <!--MX_001/MX_001.Part__Feature001.-->
-      <origin rpy="${M_PI} 0 -${M_PI/2}" xyz="0.0 0.050 0.047"/>
+      <origin rpy="${M_PI} 0 ${-M_PI/2}" xyz="0.0 0.050 0.047"/>
       <geometry>
-        <mesh filename="file:///home/sbzrgn/Desktop/My-ROS2_Projects/My-ROS2/Robotics_Projects/Omni4Wheel_MobileRobot/omni_ws/src/omnirobot_description/meshes/c920_Camera.dae"/>
+        <mesh filename="package://omnirobot_description/meshes/c920_Camera.dae"/>
       </geometry>
     </visual>
+
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.015 0.0 0.037"/>
+      <geometry>
+        <box size="0.03 0.06 0.04"/>
+      </geometry>
+    </collision>
+
+    <inertial>
+      <mass value="0.1"/>
+      <origin rpy="0 0 0" xyz="-0.015 0.0 0.037"/>
+      <inertia ixx="1e-4" ixy="0.0" ixz="0.0"
+              iyy="1e-4" iyz="0.0"
+              izz="1e-4"/>
+    </inertial>
   </link>
-  <joint name="camera_base2_Joint" type="fixed">
-    <parent link="l_Body001"/>
+  <joint name="camera_base3_Joint" type="fixed">
+    <parent link="l_Body002"/>
     <child link="camera_link"/>
     <origin rpy="0 0 0" xyz="0.08 0 0"/>
   </joint>
 
-  <!-- Simplified camera for gz-sim -->
+  <!-- Gazebo Sim Camera Sensor -->
   <gazebo reference="camera_link">
-    <pose>0 1 0 0 0 0</pose>
     <sensor name="camera_sensor" type="camera">
+      <!-- <pose>0 1 0 0 0 0</pose> -->
+      <pose>0 0 0 0 0 0</pose>
       <always_on>true</always_on>
       <update_rate>10.0</update_rate>
       <visualize>true</visualize>
@@ -26,14 +42,15 @@
       <camera>
         <horizontal_fov>1.047</horizontal_fov>
         <image>
-        <width>320</width>
-        <height>240</height>
-        <format>R8G8B8</format>
+          <width>320</width>
+          <height>240</height>
+          <format>R8G8B8</format>
         </image>
+        <clip>
+          <near>0.05</near>
+          <far>20.0</far>
+        </clip>
       </camera>
-      <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
-        <render_engine>ogre2</render_engine>
-      </plugin>
     </sensor>
   </gazebo>
 
