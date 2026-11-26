@@ -6,7 +6,7 @@
     <visual>
       <origin rpy="1.57079637 0 1.57079637" xyz="-0.04 0.01 0.005"/>
       <geometry>
-        <mesh filename="package://omnirobot_description/meshes/imu.dae"/>
+        <mesh filename="file://$(find omnirobot_description)/meshes/imu.dae"/>
       </geometry>
     </visual>
     <collision>
