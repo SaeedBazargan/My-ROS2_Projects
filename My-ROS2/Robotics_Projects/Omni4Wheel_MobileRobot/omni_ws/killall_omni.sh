@@ -5,6 +5,8 @@
 
 ps aux | grep gz | grep -v grep | awk '{print $2}' | xargs -r kill -9
 pkill -f "line_follower"
+pkill -f "odometry"
+pkill -f "fusion_sensors"
 # pkill -f "omnirobot_gzSim"
 
 
