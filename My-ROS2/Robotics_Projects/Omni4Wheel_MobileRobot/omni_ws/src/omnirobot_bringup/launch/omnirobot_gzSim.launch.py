@@ -55,7 +55,7 @@ def generate_launch_description():
                     "-topic", "robot_description",
                     "-name", "omnirobot",
                     "-x", "0.1",
-                    "-y", "-1",
+                    "-y", "0.0",
                     "-z", "0.1"
                 ],
                 output="screen",
@@ -105,6 +105,18 @@ def generate_launch_description():
     #     arguments=["omni_wheel_drive_controller"],
     # ) 
 
+    diff_drive_controller_spawner = TimerAction(
+        period=5.0,
+        actions=[
+            Node(
+                package="controller_manager",
+                executable="spawner",
+                arguments=["diff_drive_controller"],
+                output="screen",
+            )
+        ]
+    )
+
     rviz_node = Node(
         package="rviz2",
         executable="rviz2",
@@ -121,6 +133,7 @@ def generate_launch_description():
         ros_gazebo_sim_node,
         ros_gazebo_bridge_node,
         joint_state_broadcaster_spawner,
-        omni_wheel_drive_controller_spawner,
+        # omni_wheel_drive_controller_spawner,
+        diff_drive_controller_spawner,
         rviz_node,
     ])

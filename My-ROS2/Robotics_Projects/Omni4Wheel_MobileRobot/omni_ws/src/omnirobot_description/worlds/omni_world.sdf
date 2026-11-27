@@ -1,9 +1,11 @@
 <sdf version='1.10'>
   <world name='empty'>
+    <!-- Camera and Lidar data -->
     <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
       <render_engine>ogre2</render_engine>
     </plugin>
 
+    <!-- IMU data -->
     <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
 
     <physics name='1ms' type='ignored'>
