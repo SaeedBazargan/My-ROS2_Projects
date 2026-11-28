@@ -58,8 +58,8 @@ def generate_launch_description():
                 arguments=[
                     "-topic", "robot_description",
                     "-name", "omnirobot",
-                    "-x", "0.1",
-                    "-y", "0.0",
+                    "-x", "-1.0",
+                    "-y", "-1.55",
                     "-z", "0.1"
                 ],
                 output="screen",

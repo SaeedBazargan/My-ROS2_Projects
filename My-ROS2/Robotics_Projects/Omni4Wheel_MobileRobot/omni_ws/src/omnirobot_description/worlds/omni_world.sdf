@@ -1,5 +1,6 @@
 <sdf version='1.10'>
   <world name='empty'>
+
     <!-- Camera and Lidar data -->
     <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
       <render_engine>ogre2</render_engine>
@@ -25,7 +26,6 @@
       <background>0.699999988 0.699999988 0.699999988 1</background>
       <shadows>true</shadows>
     </scene>
-
 
     <model name='ground_plane'>
       <static>true</static>
@@ -77,6 +77,20 @@
       <self_collide>false</self_collide>
     </model>
 
+    <model name='room'>
+      <static>true</static>
+
+      <link name='link'>
+        <visual name='visual'>
+          <geometry>
+            <mesh>
+              <uri>models/room.dae</uri>
+            </mesh>
+          </geometry>
+        </visual>
+      </link>
+      <pose>0 0 0 0 0 -1.5708</pose>
+    </model>
 
     <model name='line'>
       <static>true</static>
@@ -85,57 +99,43 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>models/line.stl</uri>
+              <uri>models/line.dae</uri>
             </mesh>
           </geometry>
-
-          <material>
-            <ambient>0 0 1 1</ambient>
-            <diffuse>0 0 1 1</diffuse>
-            <specular>0.1 0.1 0.1 1</specular>
-          </material>
         </visual>
       </link>
-
-      <pose>0 0 0.001 0 0 -1.5708</pose>
+      <pose>0 -4.4587814343444306e-22 0 0 0 -1.5700000000000001</pose>
     </model>
 
-    <model name='room'>
+    <model name='pedestrianCrossing'>
+      <static>true</static>
+  
       <link name='link'>
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>models/room.stl</uri>
+              <uri>models/pedestrianCrossing.dae</uri>
             </mesh>
           </geometry>
         </visual>
-        <collision name='collision'>
-          <geometry>
-            <mesh>
-              <uri>models/room.stl</uri>
-            </mesh>
-          </geometry>
-        </collision>
-        <pose>0 0 0 0 0 0</pose>
-        <inertial>
-          <pose>0 0 0 0 0 0</pose>
-          <mass>1</mass>
-          <inertia>
-            <ixx>1</ixx>
-            <ixy>0</ixy>
-            <ixz>0</ixz>
-            <iyy>1</iyy>
-            <iyz>0</iyz>
-            <izz>1</izz>
-          </inertia>
-        </inertial>
-        <enable_wind>false</enable_wind>
       </link>
-      <pose>0 0 0 0 0 -1.5708</pose>
-      <static>false</static>
-      <self_collide>false</self_collide>
+      <pose>-4.9732803745414222e-05 0.065361484885215759 0 0 0 -1.5700000841906603</pose>
     </model>
 
+    <model name='goal'>
+      <static>true</static>
+
+      <link name='link'>
+        <visual name='visual'>
+          <geometry>
+            <mesh>
+              <uri>models/goal.dae</uri>
+            </mesh>
+          </geometry>
+        </visual>
+      </link>
+      <pose>0.0053895562887191634 3.2434756755828857 0 0 0 1.5751399084959998</pose>
+    </model>
 
     <light name='sun' type='directional'>
       <pose>0 0 10 0 0 0</pose>
