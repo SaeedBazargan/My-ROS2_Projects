@@ -5,6 +5,11 @@
 #include <thread>
 #include <functional>
 
+/*
+* This code replaces this command:
+* ros2 service call /slam_toolbox/save_map slam_toolbox/srv/SaveMap "{name: {data: 'mymap'}}"
+*/
+
 class SaveMapKeyboard : public rclcpp::Node
 {
 public:
@@ -58,7 +63,7 @@ private:
 
         auto request = std::make_shared<slam_toolbox::srv::SaveMap::Request>();
         request->name.data = "mymap2";
-        client_->async_send_request(request,std::bind(
+        client_->async_send_request(request, std::bind(
                 &SaveMapKeyboard::save_map_callback,
                 this,
                 std::placeholders::_1));
@@ -70,8 +75,8 @@ private:
     {
         auto response = future.get();
 
-        // RCLCPP_INFO(this->get_logger(), "SaveMap response result: %d", response->result);
-        if(response->result)
+        // RCLCPP_INFO(this->get_logger(), "1111111111: %d", response->result);
+        if(response->result == response->RESULT_SUCCESS)
         {
             RCLCPP_INFO(this->get_logger(), "Map saved successfully!");
         }

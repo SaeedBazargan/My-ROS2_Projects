@@ -131,8 +131,8 @@ def generate_launch_description():
 
     return LaunchDescription([
         robot_state_publisher_node,
-        # start_gazebo,
-        start_gazebo_without_3D,
+        start_gazebo,
+        # start_gazebo_without_3D,
         # start_gazebo_with_NVIDIA,
         ros_gazebo_sim_node,
         ros_gazebo_bridge_node,
